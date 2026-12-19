@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cuarzo — A Wayland desktop, crafted from scratch</title>
+  <meta name="description" content="Cuarzo brings a macOS-like experience to Linux: a complete Wayland desktop with its own compositor, global menu bar, dock, notifications, apps and the C++ libraries behind them.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top"><img src="assets/logo.svg" alt="" height="28" style="width:auto"><span>Cuarzo</span></a>
+  <nav>
+    <a href="#desktop">Desktop</a>
+    <a href="#apps">Apps</a>
+    <a href="#levels">Levels Pro</a>
+    <a href="#inside">Under the hood</a>
+    <a href="#support">Support</a>
+    <a href="#get" class="pill">Get Cuarzo</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <p class="eyebrow reveal">Open source · Wayland · LGPL 2.1</p>
+    <h1 class="reveal">A desktop that feels<br><span class="shine">crystal clear.</span></h1>
+    <p class="lead reveal">Cuarzo brings the look and feel of macOS to Linux: a global menu bar, a dock, Exposé, Launchpad, a Control Center and a family of apps that work the way you expect. It's a complete desktop built from the ground up, with its own Wayland compositor and C++ toolkit.</p>
+    <div class="cta reveal">
+      <a class="btn primary" href="#get">Get Cuarzo</a>
+      <a class="btn ghost" href="https://github.com/CuarzoSoftware/Cuarzo">View on GitHub</a>
+    </div>
+
+    <div class="hero-shot reveal" data-tilt>
+      <div class="frame">
+        <img class="layer base" src="assets/shots/desktop_train.webp" alt="The Cuarzo desktop with its menu bar, a dock with two minimized windows, and desktop icons" width="2880" height="1800">
+        <img class="layer cycle" src="assets/shots/notif_banner.webp" alt="" width="2880" height="1800">
+        <img class="layer cycle" src="assets/shots/control_center.webp" alt="" width="2880" height="1800">
+        <img class="layer cycle" src="assets/shots/launchpad.webp" alt="" width="2880" height="1800">
+      </div>
+      <div class="glow"></div>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <section class="stats">
+    <div class="stat reveal"><b>100%</b><span>Wayland native</span></div>
+    <div class="stat reveal"><b>GPU</b><span>rendered, with live blur</span></div>
+    <div class="stat reveal"><b>8</b><span>apps of its own</span></div>
+    <div class="stat reveal"><b>12</b><span>libraries, one framework</span></div>
+  </section>
+
+  <!-- Desktop -->
+  <section id="desktop" class="section">
+    <header class="section-head reveal">
+      <p class="eyebrow">The desktop</p>
+      <h2>Everything in its place.</h2>
+      <p>Crystals, Cuarzo's compositor, brings the whole desktop together: windows with blurred backgrounds, smooth gestures and a shell that stays out of your way.</p>
+    </header>
+
+    <article class="feature reveal">
+      <div class="copy">
+        <h3>Exposé and workspaces</h3>
+        <p>Swipe up with three fingers to see every window at once, and sideways to move between workspaces. Fullscreen apps get a workspace of their own, and Show Desktop slides everything aside with a springy animation.</p>
+        <ul class="ticks"><li>Three-finger gestures that follow your fingers</li><li>Live blur behind menus, the dock and window sidebars</li><li>Fractional scaling with optional oversampling</li></ul>
+      </div>
+      <figure class="shot"><img loading="lazy" src="assets/shots/dark_expose.webp" alt="Exposé in dark mode: System Settings and Retina on the first desktop, Calendar fullscreen in its own workspace, and a second desktop" width="2880" height="1800"></figure>
+    </article>
+
+    <article class="feature flip reveal">
+      <div class="copy">
+        <h3>Notifications, done right</h3>
+        <p>Banners slide in under the menu bar and wait for you in the notification center. Do Not Disturb is one switch away, and every app has to ask before it can send you anything.</p>
+        <ul class="ticks"><li>Freedesktop notifications spec 1.2, with actions</li><li>Per-app permissions in System Settings</li><li>Reminders and calendar alerts even while the app is closed</li></ul>
+      </div>
+      <figure class="shot"><img loading="lazy" src="assets/shots/notif_center.webp" alt="The notification center with messages from Mail, Calendar, Levels Pro, Contacts and Reminders" width="2880" height="1800"></figure>
+    </article>
+
+    <article class="feature reveal">
+      <div class="copy">
+        <h3>Control Center</h3>
+        <p>Wi-Fi, Bluetooth, Dark Mode, Night Shift, brightness, volume and whatever is playing, in one rounded panel under the menu bar.</p>
+        <ul class="ticks"><li>Join networks right from the panel</li><li>Now Playing for any MPRIS media player</li><li>Pick audio outputs and inputs</li></ul>
+      </div>
+      <figure class="shot"><img loading="lazy" src="assets/shots/control_center.webp" alt="The Control Center open under the menu bar, playing Strawberry Fields Forever by The Beatles" width="2880" height="1800"></figure>
+    </article>
+
+    <article class="feature flip reveal">
+      <div class="copy">
+        <h3>Launchpad</h3>
+        <p>Every app in pages over your blurred wallpaper. Type to search, drag to rearrange, drop one app on another to make a group.</p>
+        <ul class="ticks"><li>Search by name, generic name and keywords</li><li>Groups with editable names</li><li>Drag apps straight to the dock</li></ul>
+      </div>
+      <figure class="shot"><img loading="lazy" src="assets/shots/launchpad.webp" alt="Launchpad showing a page of apps over the blurred wallpaper" width="2880" height="1800"></figure>
+    </article>
+
+    <article class="feature reveal">
+      <div class="copy">
+        <h3>Screenshots and recordings</h3>
+        <p>Capture the whole screen, a window or just a portion, or record a video of it, from a toolbar that remembers your last selection. Choose where captures go, set a timer, and drag the floating thumbnail straight into any app.</p>
+        <ul class="keys">
+          <li><span><kbd>Shift</kbd><kbd>Super</kbd><kbd>3</kbd></span> The entire screen</li>
+          <li><span><kbd>Shift</kbd><kbd>Super</kbd><kbd>4</kbd></span> A portion you select</li>
+          <li><span><kbd>Shift</kbd><kbd>Super</kbd><kbd>5</kbd></span> The capture and recording toolbar</li>
+          <li><span><kbd>Print Screen</kbd></span> The entire screen, too</li>
+          <li><span><kbd>Ctrl</kbd><kbd>Super</kbd><kbd>Esc</kbd></span> Stops a recording</li>
+        </ul>
+        <p class="hint">Add <kbd>Ctrl</kbd> to a capture shortcut to copy it to the clipboard instead.</p>
+      </div>
+      <figure class="shot"><img loading="lazy" src="assets/shots/capture_options.webp" alt="The capture toolbar over a selected portion of the screen, with its Options menu open" width="2880" height="1800"></figure>
+    </article>
+
+    <article class="feature flip reveal">
+      <div class="copy">
+        <h3>Share your screen anywhere</h3>
+        <p>OBS, browsers and video call apps can capture screens and windows through xdg-desktop-portal and PipeWire. Frames are shared as DMA-bufs, without copies, and with damage tracking only the parts of the screen that changed are sent.</p>
+        <ul class="ticks"><li>Screens and single windows</li><li>Every capture has to be accepted by the compositor</li><li>Built on the standard ext-image-copy-capture protocol</li></ul>
+      </div>
+      <figure class="shot"><img loading="lazy" src="assets/shots/obs_capture.webp" alt="OBS Studio recording the Cuarzo desktop through PipeWire, its preview showing itself in an endless mirror" width="2880" height="1800"></figure>
+    </article>
+
+    <!-- Light / dark comparison -->
+    <div class="compare-wrap reveal">
+      <header class="section-head small">
+        <h3>Day and night.</h3>
+        <p>Light and dark appearance, with wallpapers that follow the time of day. Drag to compare.</p>
+      </header>
+      <div class="compare" id="compare">
+        <img src="assets/shots/desktop_dark.webp" alt="The desktop in dark mode with the night wallpaper" width="2880" height="1800">
+        <div class="compare-top"><img src="assets/shots/desktop_light.webp" alt="The desktop in light mode with the day wallpaper" width="2880" height="1800"></div>
+        <div class="compare-handle" role="slider" aria-label="Compare light and dark" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span></span></div>
+      </div>
+    </div>
+
+    <article class="feature reveal">
+      <div class="copy">
+        <h3>A lock screen that blurs in</h3>
+        <p>Doorman locks the session over your wallpaper, with your picture and name front and center. Unlock and it blurs away.</p>
+      </div>
+      <figure class="shot"><img loading="lazy" src="assets/shots/lockscreen.webp" alt="The lock screen with the user's picture, name and password field" width="2880" height="1800"></figure>
+    </article>
+
+    <article class="feature flip reveal">
+      <div class="copy">
+        <h3>Your dedicated GPU, one click away</h3>
+        <p>On laptops with two graphics cards, the dock lists both by name. Open any app on the dedicated GPU from its dock menu, or mark it in Edit App so it always starts there. Apps that ask for the dedicated GPU in their desktop file get it out of the box.</p>
+        <ul class="ticks"><li>NVIDIA PRIME offload and Mesa's DRI_PRIME, picked for you</li><li>Works with Flatpak apps too</li><li>The compositor keeps rendering on the efficient GPU</li></ul>
+      </div>
+      <figure class="shot"><img loading="lazy" src="assets/shots/gpu_menu.webp" alt="The dock menu of Blender with Open Using Intel Raptor Lake-S UHD Graphics and Open Using NVIDIA RTX 2000 Ada Generation Laptop GPU" width="2880" height="1800"></figure>
+    </article>
+
+    <article class="feature reveal">
+      <div class="copy">
+        <h3>Heavy apps, at full speed</h3>
+        <p>Here Blender 5.1, installed from Flathub, runs a rigged character on the NVIDIA card while Cuarzo composites it on the Intel one, sharing its buffers across the two GPUs.</p>
+      </div>
+      <figure class="shot"><img loading="lazy" src="assets/shots/blender_nvidia.webp" alt="Blender running on the NVIDIA GPU with a rigged fox character in the viewport" width="2880" height="1800"></figure>
+    </article>
+  </section>
+
+  <!-- Apps -->
+  <section id="apps" class="section">
+    <header class="section-head reveal">
+      <p class="eyebrow">Apps</p>
+      <h2>Made for the desktop they live in.</h2>
+      <p>Every Cuarzo app is built with Kay and Marco, so they share the same look, menus in the menu bar, and the little details you'd expect.</p>
+    </header>
+
+    <div class="tabs reveal" id="apps-tabs" role="tablist">
+      <button role="tab" data-app="mail" aria-selected="true"><img src="assets/icons/mail.svg" alt="">Mail</button>
+      <button role="tab" data-app="calendar"><img src="assets/icons/calendar.svg" alt="">Calendar</button>
+      <button role="tab" data-app="contacts"><img src="assets/icons/contacts.svg" alt="">Contacts</button>
+      <button role="tab" data-app="reminders"><img src="assets/icons/reminders.svg" alt="">Reminders</button>
+      <button role="tab" data-app="retina"><img src="assets/icons/retina.svg" alt="">Retina</button>
+      <button role="tab" data-app="settings"><img src="assets/icons/settings.svg" alt="">Settings</button>
+      <button role="tab" data-app="levels"><img src="assets/icons/levels.svg" alt="">Levels Pro</button>
+    </div>
+
+    <div class="app-stage reveal" id="app-stage">
+      <div class="app-copy">
+        <h3 data-field="title"></h3>
+        <p data-field="text"></p>
+        <ul class="ticks" data-field="points"></ul>
+        <div class="thumbs" data-field="thumbs"></div>
+      </div>
+      <figure class="shot big"><img data-field="img" src="assets/shots/mail_main.webp" alt="" width="2880" height="1800"></figure>
+    </div>
+  </section>
+
+  <!-- Levels Pro -->
+  <section id="levels" class="section levels">
+    <header class="section-head reveal">
+      <img class="app-icon" src="assets/icons/levels.svg" alt="" width="96" height="96">
+      <p class="eyebrow">Levels Pro</p>
+      <h2>A studio, built in.</h2>
+      <p>A digital audio workstation for Cuarzo, in the spirit of Logic Pro: audio and software instrument tracks, a mixer with sends and auxes, Drummer tracks and CLAP plug-ins with their own Kay interfaces.</p>
+    </header>
+    <figure class="shot wide reveal"><img loading="lazy" id="lv-main" src="assets/shots/lv_project.webp" alt="A Levels Pro song with drums, bass, keys, synths, guitars and vocals" width="2880" height="1800"></figure>
+    <div class="grid3">
+      <figure class="card reveal"><img loading="lazy" src="assets/shots/lv_mixer.webp" alt="The Levels Pro mixer" width="2880" height="1800"><figcaption><b>Mixer</b> Channel strips, sends, auxes and groups, with plug-in delay compensation.</figcaption></figure>
+      <figure class="card reveal"><img loading="lazy" src="assets/shots/ab_plugins.webp" alt="ABEQ with four bands and ABSampledPiano open over a Levels Pro project" width="2880" height="1800"><figcaption><b>AudioBox plug-ins</b> A sampled grand piano, a synth, drums, EQ, compressor, reverb, delay, saturation and a limiter: CLAP plug-ins drawn with Kay.</figcaption></figure>
+      <figure class="card reveal"><img loading="lazy" src="assets/shots/lv_chooser.webp" alt="The Project Chooser with templates" width="2880" height="1800"><figcaption><b>Start in seconds</b> Pick a template, set the tempo, key and signature, and play.</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- Under the hood -->
+  <section id="inside" class="section">
+    <header class="section-head reveal">
+      <p class="eyebrow">Under the hood</p>
+      <h2>One framework, top to bottom.</h2>
+      <p>Cuarzo is also a set of C++ libraries for building Wayland desktops and apps. The desktop you see above is made entirely with them.</p>
+    </header>
+
+    <div class="stack reveal">
+      <div class="layer-row apps"><h4>Apps</h4><div class="chips"><span>Mail</span><span>Calendar</span><span>Contacts</span><span>Reminders</span><span>Retina</span><span>Levels Pro</span><span>Settings</span><span>Screenshot</span></div></div>
+      <div class="layer-row shell"><h4>Shell</h4><div class="chips"><span title="Wayland compositor">Crystals</span><span title="Global menu bar">Firmament</span><span title="Dock">Shelf</span><span title="Desktop and file windows">Desk</span><span title="Notifications">Gazette</span><span title="App launcher">Launchpad</span><span title="Lock screen">Doorman</span></div></div>
+      <div class="layer-row services"><h4>Services</h4><div class="chips"><span title="Background tasks of apps, even while they're closed">Taskd</span><span title="Icons and images shared between apps">AssetBroker</span><span title="Screen casting for browsers, OBS and video calls">xdg-desktop-portal-cz</span><span title="Qt apps send their menus to the menu bar">QtCuarzo</span><span title="CLAP extension for Kay plug-in interfaces">AudioBox</span></div></div>
+      <div class="layer-row toolkit"><h4>Toolkit</h4><div class="chips"><span title="Wayland applications">Marco</span><span title="GUI toolkit">Kay</span><span title="Global menus">Heaven</span><span title="Wi-Fi, audio, battery, media players, notifications, accounts">Services</span><span title="Icon themes, desktop entries and MIME types">XDGKit</span></div></div>
+      <div class="layer-row graphics"><h4>Graphics &amp; display</h4><div class="chips"><span title="Wayland compositors">Louvre</span><span title="GPU buffers and rendering">Ream</span><span title="DRM/KMS display output">SRM</span><span title="2D graphics">Skia</span><span title="Flexbox layout">Yoga</span></div></div>
+      <div class="layer-row core"><h4>Foundation</h4><div class="chips"><span title="Event loop, objects, signals and utilities">Core</span></div></div>
+    </div>
+
+    <div class="libs">
+      <article class="lib reveal"><h4>Louvre</h4><p>A C++ library for Wayland compositors: multi-GPU, explicit sync, screen capture protocols and everything a modern compositor needs.</p></article>
+      <article class="lib reveal"><h4>Kay</h4><p>A GPU-accelerated GUI toolkit with flexbox layout, damage tracking, text editing and a full set of controls.</p></article>
+      <article class="lib reveal"><h4>Marco</h4><p>Wayland apps on top of Kay: windows, popups, menus, dialogs, layer-shell surfaces and file choosers.</p></article>
+      <article class="lib reveal"><h4>Heaven</h4><p>Global menus: apps describe their menus and the menu bar shows them, Qt apps included through QtCuarzo.</p></article>
+      <article class="lib reveal"><h4>SRM &amp; Ream</h4><p>DRM/KMS output across every GPU in the machine, and the GPU buffers and rendering shared by every layer.</p></article>
+      <article class="lib reveal"><h4>Taskd</h4><p>Apps install small tasks that keep working while they're closed: calendar alerts, reminders and new mail.</p></article>
+    </div>
+  </section>
+
+  <!-- Get -->
+  <section id="get" class="section get">
+    <header class="section-head reveal">
+      <p class="eyebrow">Get Cuarzo</p>
+      <h2>Try it today.</h2>
+      <p>Prebuilt packages for the most popular distributions, or build everything from source with Meson.</p>
+    </header>
+    <div class="distros reveal" id="distros" role="tablist" aria-label="Install on">
+      <button role="tab" data-os="fedora">Fedora</button>
+      <button role="tab" data-os="debian">Debian</button>
+      <button role="tab" data-os="ubuntu">Ubuntu</button>
+      <button role="tab" data-os="rpi">Raspberry Pi OS</button>
+      <button role="tab" data-os="arch">Arch Linux</button>
+      <button role="tab" data-os="source" aria-selected="true">From source</button>
+    </div>
+    <div class="code reveal">
+      <div class="code-bar"><i></i><i></i><i></i><span id="code-title">Build from source</span><button id="copy">Copy</button></div>
+<pre id="code-text">git clone --recurse-submodules https://github.com/CuarzoSoftware/Cuarzo.git
+cd Cuarzo
+meson setup builddir -Dbuildtype=release --wrap-mode=forcefallback
+cd builddir
+meson compile -j $(nproc)
+sudo meson install
+sudo ldconfig</pre>
+      <p class="code-note" id="code-note">Then log out and choose the <b>Cuarzo</b> session on the login screen.</p>
+    </div>
+    <div class="cta reveal">
+      <a class="btn primary" href="https://github.com/CuarzoSoftware/Cuarzo/blob/main/PACKAGES.md">Prebuilt packages</a>
+      <a class="btn ghost" href="https://github.com/CuarzoSoftware/Cuarzo/blob/main/BUILD.md">Build guide</a>
+      <a class="btn ghost" href="https://cuarzosoftware.github.io/Cuarzo/">API documentation</a>
+    </div>
+  </section>
+
+  <!-- Support -->
+  <section id="support" class="section support">
+    <header class="section-head reveal">
+      <p class="eyebrow">Support Cuarzo</p>
+      <h2>Free, now and always.</h2>
+      <p>Every Cuarzo project is free and open source, and it will stay that way: no paid editions, no ads, no tracking. Your sponsorship goes straight into the time it takes to keep building it.</p>
+    </header>
+    <div class="cta reveal">
+      <a class="btn primary" href="https://github.com/sponsors/CuarzoSoftware"><span aria-hidden="true">♥</span> Sponsor on GitHub</a>
+    </div>
+    <div class="help grid3 reveal">
+      <div class="lib"><h4>Report bugs</h4><p>Found something broken or odd? Open an issue in the project's repository, with steps to make it happen.</p></div>
+      <div class="lib"><h4>Contribute</h4><p>Code, documentation, icons and translations are all welcome. Every project is on GitHub.</p></div>
+      <div class="lib"><h4>Spread the word</h4><p>Star the repositories, try Cuarzo on your machine and tell others about it.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="brand"><img src="assets/logo.svg" alt="" height="22" style="width:auto"><span>Cuarzo</span></div>
+  <p>Cuarzo is free software, released under the GNU LGPL 2.1. Made in Chile by Eduardo Hopperdietzel.</p>
+  <details>
+    <summary>Credits</summary>
+    <p>The desktop photos in the screenshots come from Wikimedia Commons:</p>
+    <ul id="credits">
+      <li><a href="https://commons.wikimedia.org/wiki/File:Towers_of_Paine_-_Torres_del_Paine_National_Park_13.jpg">Torres del Paine</a> by Thomas Fuhrmann, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Cuernos_del_Paine_in_Torres_del_Paine_National_Park.jpg">Cuernos del Paine</a> by Pedro Szekely, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Volc%C3%A1n_Osorno_y_lago_Llanquihue.jpg">Volcán Osorno</a> by Grosasletelier, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Cuevas_de_M%C3%A1rmol_(Marble_Caves),_Patagonia,_Chile.jpg">Marble Caves</a> by Wescottm, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Laguna_Miscanti,_Chile,_2016-02-08,_DD_32.JPG">Laguna Miscanti</a> by Diego Delso, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+    </ul>
+    <p>The fox in the Blender screenshot is <a href="https://www.blendswap.com/blend/87031">Blend Swap #87031</a>, fan art released under CC0 for non-commercial use.</p>
+    <p>The album cover in Now Playing is <i>Magical Mystery Tour</i> by The Beatles, © Apple Corps Ltd.</p>
+    <p>People, events and messages in the screenshots are made up.</p>
+    <p>macOS is a trademark of Apple Inc. Cuarzo is an independent project, not affiliated with Apple.</p>
+  </details>
+</footer>
+
+<div class="lightbox" id="lightbox" aria-hidden="true"><img alt=""><button aria-label="Close">×</button></div>
+
+<script src="main.js"></script>
+</body>
+</html>
